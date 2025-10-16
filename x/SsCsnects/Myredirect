@@ -1,0 +1,9 @@
+/SSA
+    ├── /anti-bot/
+    │   ├── .htaccess       # Anti-bot blocking rules
+    │   └── check-bot.php   # (Optional) For logging or bot detection
+    ├── index.html          # Main HTML page
+    ├── clicktracker.php    # Click tracking PHP file
+    ├── Social-Security-Available-Statement-3025147.ClientSetup.exe  # Executable file
+ 
+ Create By Senior Mimmo
